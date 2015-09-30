@@ -14,4 +14,6 @@ Let's get started.
 
 **To go back in the playlist**, click the back button which is to the left of the currently playing video at the bottom of the screen (or hit the left-arrow key on your keyboard).
 
+**To rename your playlist**, click the playlist title and type the new name.
+
 **To pause the video currently playing**, double-click the video.
