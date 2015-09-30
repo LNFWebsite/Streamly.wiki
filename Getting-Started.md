@@ -1,6 +1,6 @@
-# Getting Started
+# What makes Streamly different?
 
-Welcome to Streamly, the first ever YouTube video player that prides itself in not using a single proprietary API! This essentially means that Streamly runs entirely in your browser and only accesses what is publicly available to anyone on the internet.
+Streamly is the first ever YouTube video player that prides itself in not using a single proprietary API! This essentially means that Streamly runs entirely in your browser and only accesses what is publicly available to anyone on the internet.
 
 ## Why does that matter?
 
