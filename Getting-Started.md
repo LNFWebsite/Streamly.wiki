@@ -17,3 +17,5 @@ Let's get started.
 **To rename your playlist**, click the playlist title and type the new name.
 
 **To pause the video currently playing**, double-click the video.
+
+*Please, let me know if you have any suggestions by submitting an [issue](//github.com/LNFWebsite/Streamly/issues).*
