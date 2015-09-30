@@ -6,6 +6,8 @@ Let's get started.
 
 **To remove a video from your playlist**, click the remove button on the right side of the video within the playlist.
 
+**To reorder a video in your playlist**, just drag and drop it to where you want it in the playlist.
+
 **To skip to a certain video in your playlist**, click the play button on the right side of the video in the playlist.
 
 **To go forward in the playlist**, click the forward button which is to the right of the currently playing video (or hit the right-arrow key on your keyboard).
