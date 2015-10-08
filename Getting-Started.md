@@ -2,7 +2,7 @@
 
 Let's get started.
 
-**When first using Streamly you need to allow pop-ups. These are used to display the results of your search. [[instructions for Chrome](https://support.google.com/chrome/answer/95472?hl=en) [and Firefox](https://support.mozilla.org/en-US/kb/pop-blocker-settings-exceptions-troubleshooting)]**
+**When first using Streamly you may need to allow pop-ups. These are used to display the results of your search. [[instructions for Chrome](https://support.google.com/chrome/answer/95472?hl=en) [and Firefox](https://support.mozilla.org/en-US/kb/pop-blocker-settings-exceptions-troubleshooting)]**
 
 **To add a video to your new playlist**, search for the video using the searchbox on top. A YouTube pop-up with search results will open (if it doesn't, see above). Once you find the video you wish to add, drag it over to the open Streamly tab and drop it anywhere on the screen.
 
