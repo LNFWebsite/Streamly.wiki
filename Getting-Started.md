@@ -26,6 +26,6 @@ Let's get started.
 
 ## Tips and Tricks
 
-Leave the YouTube search results pop-up window open instead of closing it every time. The new search results should just overwrite the existing window (you won't get a bunch of pop-up windows piling up). When you're done with Streamly, just close both the Streamly tab and the search results pop-up window.
+- Leave the YouTube search results pop-up window open instead of closing it every time. The new search results should just overwrite the existing window (you won't get a bunch of pop-up windows piling up). When you're done with Streamly, just close both the Streamly tab and the search results pop-up window.
 
-If you have a YouTube video open already and you want to add it to Streamly, just copy its URL (either youtu.be or the normal youtube.com) and paste it into Streamly.
+- If you have a YouTube video open already and you want to add it to Streamly, just copy its URL (either youtu.be or the normal youtube.com) and paste it into Streamly.
