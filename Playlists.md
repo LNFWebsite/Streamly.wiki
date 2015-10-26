@@ -1,5 +1,5 @@
 # Streamly Playlists Wiki
-*The following is a wiki collection of playlists for Streamly*
+*The following is a wiki collection of playlists for Streamly. See [How do I contribute](#how-do-i-contribute) for more info.*
 
 ## How do I contribute?
 
