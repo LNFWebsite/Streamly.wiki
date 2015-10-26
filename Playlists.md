@@ -1,3 +1,8 @@
+<style>
+a {
+  background-color: black;
+}
+</style>
 # Streamly Playlists Wiki
 *The following is a wiki collection of playlists for Streamly. See [How do I contribute](#how-do-i-contribute) for more info.*
 
