@@ -26,6 +26,6 @@ Let's get started.
 
 ## Tips and Tricks
 
-- If you have a YouTube video open already and you want to add it to Streamly, just copy its URL (either youtu.be or the normal youtube.com) and paste it into Streamly.
+- If you have a YouTube video open already and you want to add it to Streamly, just copy its URL (either youtu.be or the normal youtube.com) and paste it into the Streamly search box.
 
 - If you want to save your playlist as a browser bookmark, pause the currently playing video, then bookmark it. The name of the playlist will appear as the title of the bookmark.
