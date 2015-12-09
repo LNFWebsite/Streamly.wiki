@@ -1,6 +1,8 @@
 # Welcome to Streamly!
 
-Let's get started.
+So you've made it to my project. I'll assume you would like to see it working, so... First things first, take a look at our [Playlist Wiki](//github.com/LNFWebsite/Streamly/wiki/Playlists), and click on one of the links to listen.
+
+Now, for learning how to use it yourself, read on...
 
 **When first using Streamly you may need to allow pop-ups. These are used to display the results of your search. [[instructions for Chrome](https://support.google.com/chrome/answer/95472?hl=en) [and Firefox](https://support.mozilla.org/en-US/kb/pop-blocker-settings-exceptions-troubleshooting)]**
 
@@ -26,6 +28,6 @@ Let's get started.
 
 ## Tips and Tricks
 
-- If you have a YouTube video open already and you want to add it to Streamly, just copy its URL (either youtu.be or the normal youtube.com) and paste it into the Streamly search box.
+- If you have a YouTube video open already and you want to add it to Streamly, just copy its URL (either youtu.be or the normal youtube.com) and paste it into the Streamly search box. This can be done even easier by clicking the share button below the YouTube video if on youtube.com, otherwise if you are viewing the video in an embedded frame, just drag and drop the YouTube logo in the bottom right of the video to the open Streamly tab.
 
 - If you want to save your playlist as a browser bookmark, pause the currently playing video, then bookmark it. The name of the playlist will appear as the title of the bookmark.
