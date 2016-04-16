@@ -26,6 +26,8 @@ Now, for learning how to use it yourself, read on...
 
 **To repeat the playlist**, click the Playlist repeat button in the settings panel.
 
+**To turn on Streamly Radio**, click the Streamly Radio button in the settings panel, or press the key "**R**".
+
 *Please, let me know if you have any suggestions by submitting an [issue](//github.com/LNFWebsite/Streamly/issues).*
 
 ## Streamly Radio
