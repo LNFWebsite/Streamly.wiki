@@ -24,6 +24,8 @@ Now, for learning how to use it yourself, read on...
 
 **To pause the video currently playing**, double-click the video.
 
+**To repeat the playlist**, click the Playlist repeat button in the settings panel.
+
 *Please, let me know if you have any suggestions by submitting an [issue](//github.com/LNFWebsite/Streamly/issues).*
 
 ## Streamly Radio
