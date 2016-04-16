@@ -26,6 +26,18 @@ Now, for learning how to use it yourself, read on...
 
 *Please, let me know if you have any suggestions by submitting an [issue](//github.com/LNFWebsite/Streamly/issues).*
 
+## Streamly Radio
+
+In order to use Streamly Radio, click the Streamly Radio icon in the settings panel or press the key "**R**".
+
+Streamly Radio begins with the video which you are currently viewing and loads the following videos based on suggestions from that video. As you progress through the playlist, you will see one video highlighted in green. This is the one that suggestions are currently being generated from.
+
+Every 25 videos, this "base" video generating the suggestions changes to the one you are currently playing. If you wish to change this manually, all you have to do is shut off Streamly Radio, go to the video which you choose as the "base" video, and start Streamly Radio again. You may then go to the end of your playlist and it will generate from the video you chose.
+
+If you don't like the video it has suggested, all you have to do is remove it from the playlist.
+
+Since Streamly Radio is a beta feature, be sure to report any issues or bugs to the [issues](//github.com/LNFWebsite/Streamly/issues) page.
+
 ## Tips and Tricks
 
 - If you have a YouTube video open already and you want to add it to Streamly, just copy its URL (either youtu.be or the normal youtube.com) and paste it into the Streamly search box. This can be done even easier by clicking the share button below the YouTube video if on youtube.com, otherwise if you are viewing the video in an embedded frame, just drag and drop the YouTube logo in the bottom right of the video to the open Streamly tab.
