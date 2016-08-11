@@ -26,11 +26,13 @@ Now, for learning how to use it yourself, read on...
 
 **To repeat the playlist**, click the Playlist repeat button in the settings panel.
 
-**To turn on Streamly Radio**, click the Streamly Radio button in the settings panel, or press the key "**R**".
+**To turn on Streamly Radio**, click the Streamly Radio button in the settings panel, or press the key "**R**". This will generate suggestions once a video is loaded (see more below).
 
 *Please, let me know if you have any suggestions by submitting an [issue](//github.com/LNFWebsite/Streamly/issues).*
 
 ## Streamly Radio
+
+Streamly Radio is a feature of Streamly which automatically adds suggested videos to the playlist.
 
 In order to use Streamly Radio, click the Streamly Radio icon in the settings panel or press the key "**R**".
 
