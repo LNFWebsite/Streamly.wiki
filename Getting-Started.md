@@ -22,7 +22,7 @@ Now, for learning how to use it yourself, read on...
 
 **To rename your playlist**, click the playlist title and type the new name.
 
-**To pause the video currently playing**, double-click the video.
+**To pause video, skip through video, change volume... etc...** you may do this just as you normally would in YouTube (if you don't know how to do this, check out https://support.google.com/youtube/#topic=4355266).
 
 **To repeat the playlist**, click the Playlist repeat button in the settings panel.
 
