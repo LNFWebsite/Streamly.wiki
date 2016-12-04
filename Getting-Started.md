@@ -54,6 +54,8 @@ A video highlighted in *green* is the base video for Streamly Radio (see Streaml
 
 A video highlighted in *red* encountered an error when Streamly attempted to play it. This is typically due to the video being removed from YouTube, or the video creator being banned from YouTube.
 
+All of these highlights only persist (last) for the duration of your browser's tab. They are not added to your playlist.
+
 ## Tips and Tricks
 
 - If you have a YouTube video open already and you want to add it to Streamly, just copy its URL (either youtu.be or the normal youtube.com) and paste it into the Streamly search box. This can be done even easier by clicking the share button below the YouTube video if on youtube.com, otherwise if you are viewing the video in an embedded frame, just drag and drop the YouTube logo in the bottom right of the video to the open Streamly tab.
