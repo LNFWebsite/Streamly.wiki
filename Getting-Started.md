@@ -44,6 +44,16 @@ If you don't like the video it has suggested, all you have to do is remove it fr
 
 Since Streamly Radio is a beta feature, be sure to report any issues or bugs to the [issues](//github.com/LNFWebsite/Streamly/issues) page.
 
+## Video Highlighting Legend
+
+In the playlist, you may notice some videos are highlighted in the playlist. These signify either an issue with playing the video, or a feature that is using one video over the others. These are their meanings:
+
+A video highlighted in *orange* is the currently playing video.
+
+A video highlighted in *green* is the base video for Streamly Radio (see Streamly Radio above).
+
+A video highlighted in *red* encountered an error when Streamly attempted to play it. This is typically due to the video being removed from YouTube, or the video creator being banned from YouTube.
+
 ## Tips and Tricks
 
 - If you have a YouTube video open already and you want to add it to Streamly, just copy its URL (either youtu.be or the normal youtube.com) and paste it into the Streamly search box. This can be done even easier by clicking the share button below the YouTube video if on youtube.com, otherwise if you are viewing the video in an embedded frame, just drag and drop the YouTube logo in the bottom right of the video to the open Streamly tab.
