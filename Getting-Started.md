@@ -26,9 +26,25 @@ Now, for learning how to use it yourself, read on...
 
 **To repeat the playlist**, click the Playlist repeat button in the settings panel.
 
+**To shuffle the playlist**, click the Playlist shuffle button in the settings panel.
+
+**To un-shuffle the playlist**, click the Playlist shuffle button again.
+
+**To turn on shuffle repeat**, turn on both shuffle and repeat at the same time.
+
 **To turn on Streamly Radio**, click the Streamly Radio button in the settings panel, or press the key "**R**". This will generate suggestions once a video is loaded (see more below).
 
 *Please, let me know if you have any suggestions by submitting an [issue](//github.com/LNFWebsite/Streamly/issues).*
+
+## Shuffle/Repeat
+
+The *Repeat* option lets you repeat your playlist indefinitely. This does not persist with your playlist.
+
+The *Shuffle* option lets you randomly reorder the videos in your playlist. This *does* persist with your playlist.
+
+* If you are paused on the first video in your playlist, shuffle will keep you on the first video so that you may play your shuffled playlist from the beginning.
+
+* Otherwise, Streamly will follow the video which you are currently on during the shuffle. This will make it move to a different position in the playlist.
 
 ## Streamly Radio
 
