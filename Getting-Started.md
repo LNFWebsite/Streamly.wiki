@@ -26,6 +26,8 @@ Now, for learning how to use it yourself, read on...
 
 **To repeat the playlist**, click the Playlist repeat button in the settings panel.
 
+**To specify new videos to be added after the current one,** click the "Added videos will play next" button in the settings panel.
+
 **To shuffle the playlist**, click the Playlist shuffle button in the settings panel.
 
 **To un-shuffle the playlist**, click the Playlist shuffle button again.
@@ -36,7 +38,9 @@ Now, for learning how to use it yourself, read on...
 
 *Please, let me know if you have any suggestions by submitting an [issue](//github.com/LNFWebsite/Streamly/issues).*
 
-## Shuffle/Repeat
+## Shuffle/Repeat/Added videos will play next
+
+The *Added videos will play next* option lets you automatically place new videos in the playlist to play directly after the currently playing one. This is useful if you wish to quickly add a new video that you thought of without having to drag it up from the bottom of the playlist.
 
 The *Repeat* option lets you repeat your playlist indefinitely. This does not persist with your playlist.
 
