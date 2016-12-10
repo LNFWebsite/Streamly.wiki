@@ -48,6 +48,8 @@ The *Shuffle* option lets you randomly reorder the videos in your playlist. This
 
 ***If you wish to revert to your playlist before shuffling, simply click the Shuffle button again (any videos added during your shuffle will be dumped to the end of your pre-shuffled playlist).***
 
+***Note: You may NOT revert to your playlist before shuffling after you have closed/refreshed the tab of Streamly on which you shuffled. This is because the original playlist is wiped out, it is NOT stored within the playlist.***
+
 * If you are paused on the first video in your playlist, shuffle will keep you on the first video so that you may play your shuffled playlist from the beginning.
 
 * Otherwise, Streamly will follow the video which you are currently on during the shuffle. This will make it move to a different position in the playlist.
