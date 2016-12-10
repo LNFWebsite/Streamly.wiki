@@ -42,7 +42,7 @@ The *Repeat* option lets you repeat your playlist indefinitely. This does not pe
 
 The *Shuffle* option lets you randomly reorder the videos in your playlist. This *does* in fact persist with your playlist.
 
-***If you wish to revert to your playlist before shuffling, simply click the *Shuffle* button again (any videos added during your shuffle will be dumped to the end of your pre-shuffled playlist).***
+***If you wish to revert to your playlist before shuffling, simply click the Shuffle button again (any videos added during your shuffle will be dumped to the end of your pre-shuffled playlist).***
 
 * If you are paused on the first video in your playlist, shuffle will keep you on the first video so that you may play your shuffled playlist from the beginning.
 
