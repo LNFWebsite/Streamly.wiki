@@ -72,7 +72,7 @@ A video highlighted in *orange* is the currently playing video.
 
 A video highlighted in *green* is the base video for Streamly Radio (see Streamly Radio above).
 
-A video highlighted in *red* encountered an error when Streamly attempted to play it. This is typically due to the video being removed from YouTube, or the video creator being banned from YouTube.
+A video highlighted in *red* encountered an error when Streamly attempted to play it. This is typically due to the video being removed from YouTube.
 
 All of these highlights only persist (last) for the duration of your browser's tab. They are not added to your playlist.
 
