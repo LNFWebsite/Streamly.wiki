@@ -40,11 +40,13 @@ Now, for learning how to use it yourself, read on...
 
 The *Repeat* option lets you repeat your playlist indefinitely. This does not persist with your playlist.
 
-The *Shuffle* option lets you randomly reorder the videos in your playlist. This *does* persist with your playlist.
+The *Shuffle* option lets you randomly reorder the videos in your playlist. This *does* in fact persist with your playlist. If you wish to revert to your playlist before shuffling, simply click the *Shuffle* button again (any videos added during your shuffle will be dumped to the end of your pre-shuffled playlist).
 
 * If you are paused on the first video in your playlist, shuffle will keep you on the first video so that you may play your shuffled playlist from the beginning.
 
 * Otherwise, Streamly will follow the video which you are currently on during the shuffle. This will make it move to a different position in the playlist.
+
+By turning on both *Shuffle* and *Repeat* at the same time, Streamly will shuffle your playlist on every repeat. Changes made through this will also persist with the playlist.
 
 ## Streamly Radio
 
