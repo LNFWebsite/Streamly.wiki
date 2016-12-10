@@ -48,6 +48,8 @@ The *Shuffle* option lets you randomly reorder the videos in your playlist. This
 
 By turning on both *Shuffle* and *Repeat* at the same time, Streamly will shuffle your playlist on every repeat. Changes made through this will also persist with the playlist.
 
+*Again, you can always revert to your playlist's order before shuffling by clicking *Shuffle* again to turn it off.*
+
 ## Streamly Radio
 
 Streamly Radio is a feature of Streamly which automatically adds suggested videos to the playlist.
