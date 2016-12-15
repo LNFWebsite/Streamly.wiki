@@ -40,6 +40,8 @@ Now, for learning how to use it yourself, read on...
 
 ## Shuffle/Repeat/Added videos will play next
 
+These options are located in the settings panel.
+
 The *Added videos will play next* option lets you automatically place new videos in the playlist to play directly after the currently playing one. This is useful if you wish to quickly add a new video that you thought of without having to drag it up from the bottom of the playlist.
 
 The *Repeat* option lets you repeat your playlist indefinitely. This does not persist with your playlist.
