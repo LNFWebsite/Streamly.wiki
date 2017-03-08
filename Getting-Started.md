@@ -19,7 +19,7 @@ Now, for learning how to use it yourself, read on...
 
 - Note: You may easily search for 'lyric' videos by adding an 'l' (not 'i') to the end of your search (both standard search and Quick Search).
 
-  > wake me up by avicii l
+  > wake me up by avicii l  
   > shake it off by taylor swift l\\
 
 **To remove a video from your playlist**, click the remove button on the right side of the video within the playlist.
