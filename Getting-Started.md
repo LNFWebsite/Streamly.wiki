@@ -14,7 +14,7 @@ Now, for learning how to use it yourself, read on...
 
 - For Quick Search, type your search followed by a backslash '\\'. The top search result will immediately pop in to your playlist.
 
-  > some nights by fun\\
+  > some nights by fun\\  
   > a tale of two cities librivox\\
 
 - Note: You may easily search for 'lyric' videos by adding an 'l' (not 'i') to the end of your search (both standard search and Quick Search).
