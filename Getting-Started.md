@@ -15,11 +15,13 @@ Now, for learning how to use it yourself, read on...
 - For Quick Search, type your search followed by a backslash '\\'. The top search result will immediately pop in to your playlist.
 
   > "Some Nights by Fun\\"
+
     "A Tale of Two Cities Librivox\\"
 
-Note: You may easily search for 'lyric' videos by adding an 'l' (not 'i') to the end of your search (both standard search and Quick Search).
+- Note: You may easily search for 'lyric' videos by adding an 'l' (not 'i') to the end of your search (both standard search and Quick Search).
 
   > "Wake Me Up by Avicii l"
+
     "Shake It Off by Taylor Swift l\\"
 
 **To remove a video from your playlist**, click the remove button on the right side of the video within the playlist.
