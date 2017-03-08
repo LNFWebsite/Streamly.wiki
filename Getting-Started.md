@@ -17,7 +17,7 @@ Now, for learning how to use it yourself, read on...
   > some nights by fun\\  
   > a tale of two cities librivox\\
 
-- Note: You may easily search for 'lyric' videos by adding an 'l' (not 'i') to the end of your search (both standard search and Quick Search).
+- Note: You may easily search for 'lyric' videos by adding an 'l' (not 'i') to the end of your search (This applies to both standard search and Quick Search).
 
   > wake me up by avicii l  
   > shake it off by taylor swift l\\
