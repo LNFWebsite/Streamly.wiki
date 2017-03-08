@@ -8,7 +8,13 @@ Now, for learning how to use it yourself, read on...
 
 ## Instructions
 
-**To add a video to your new playlist**, search for the video using the searchbox on top. A YouTube pop-up with search results will open (if it doesn't, see above). Once you find the video you wish to add, drag it over to the open Streamly tab and drop it anywhere on the screen.
+**To add a video to your new playlist**, search for the video using the searchbox on top:
+
+- For standard searching, a YouTube pop-up with search results will open (if it doesn't, see above). Once you find the video you wish to add, drag it over to the open Streamly tab and drop it anywhere on the screen.
+
+- For Quick Search, type your search followed by a backslash (\\). The top search result will immediately pop in to your playlist. (ex. "Some Nights by Fun\\", "A Tale of Two Cities Librivox\\")
+
+Note: You may easily search for 'lyric' videos by adding an 'l' to the end of your search (both standard search and Quick Search). (ex. "Wake Me Up by Avicii l", "Shake It Off by Taylor Swift l\\")
 
 **To remove a video from your playlist**, click the remove button on the right side of the video within the playlist.
 
