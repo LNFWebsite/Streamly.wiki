@@ -17,6 +17,8 @@ Now, for learning how to use it yourself, read on...
   > some nights by fun\\  
   > a tale of two cities librivox\\
 
+  **If the first search result isn't what you were looking for, type a backslash '\\' without any search to add the 2nd search result. Backslash again for 3rd result... etc...**
+
 - Note: You may easily search for 'lyric' videos by adding an 'l' (not 'i') to the end of your search (This applies to both standard search and Quick Search).
 
   > wake me up by avicii l  
