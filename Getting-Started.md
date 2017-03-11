@@ -108,6 +108,8 @@ All normal video features may be operated with the arrow keys and the spacebar w
 
 ## Tips and Tricks
 
+- You can convert Streamly into a web-app by going to `More tools...->Add to Desktop` on Chrome and keeping `Open as Window` checked. *You can then shrink this down to a mobile size and enter Zen mode for a simple clean interface for your on-the-fly playlists.*
+
 - If you have a YouTube video open already and you want to add it to Streamly, just copy its URL (either youtu.be or the normal youtube.com) and paste it into the Streamly search box. This can be done even easier by clicking the share button below the YouTube video if on youtube.com, otherwise if you are viewing the video in an embedded frame, just drag and drop the YouTube logo in the bottom right of the video to the open Streamly tab.
 
 - If you want to save your playlist as a browser bookmark, pause the currently playing video, then bookmark it. The name of the playlist will appear as the title of the bookmark.
