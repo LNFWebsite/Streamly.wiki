@@ -104,7 +104,7 @@ Zen mode is a new feature that lets you view your playlist exclusively without t
 
 To enable/disable Zen mode, press `z`.
 
-All normal video features may be operated with the arrow keys and the spacebar.
+All normal video features may be operated with the arrow keys and the spacebar while in Zen mode.
 
 ## Tips and Tricks
 
