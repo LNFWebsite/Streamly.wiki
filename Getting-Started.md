@@ -104,6 +104,8 @@ Zen mode is a new feature that lets you view your playlist exclusively without t
 
 To enable/disable Zen mode, press `z`.
 
+All normal video features may be operated with the arrow keys and the spacebar.
+
 ## Tips and Tricks
 
 - If you have a YouTube video open already and you want to add it to Streamly, just copy its URL (either youtu.be or the normal youtube.com) and paste it into the Streamly search box. This can be done even easier by clicking the share button below the YouTube video if on youtube.com, otherwise if you are viewing the video in an embedded frame, just drag and drop the YouTube logo in the bottom right of the video to the open Streamly tab.
