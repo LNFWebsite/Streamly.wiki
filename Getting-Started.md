@@ -86,12 +86,6 @@ If you don't like the video it has suggested, all you have to do is remove it fr
 
 Since Streamly Radio is a beta feature, be sure to report any issues or bugs to the [issues](//github.com/LNFWebsite/Streamly/issues) page.
 
-## Zen mode
-
-Zen mode is a new feature that lets you view your playlist exclusively without the header on top or the video manipulation panel below.
-
-Enter Zen mode by pressing `z`.
-
 ## Video Highlighting Legend
 
 In the playlist, you may notice some videos are highlighted in the playlist. These signify either an issue with playing the video, or a feature that is using one video over the others. These are their meanings:
@@ -103,6 +97,12 @@ A video highlighted in *green* is the base video for Streamly Radio (see Streaml
 A video highlighted in *red* encountered an error when Streamly attempted to play it. This is typically due to the video being removed from YouTube.
 
 All of these highlights only persist (last) for the duration of your browser's tab. They are not added to your playlist.
+
+## Zen mode
+
+Zen mode is a new feature that lets you view your playlist exclusively without the header on top or the video manipulation panel below.
+
+Enter Zen mode by pressing `z`.
 
 ## Tips and Tricks
 
