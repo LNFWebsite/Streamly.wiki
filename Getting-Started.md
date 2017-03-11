@@ -102,7 +102,7 @@ All of these highlights only persist (last) for the duration of your browser's t
 
 Zen mode is a new feature that lets you view your playlist exclusively without the header on top or the video manipulation panel below.
 
-Enter Zen mode by pressing `z`.
+To enable/disable Zen mode, press `z`.
 
 ## Tips and Tricks
 
