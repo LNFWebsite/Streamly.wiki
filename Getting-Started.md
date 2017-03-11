@@ -86,6 +86,12 @@ If you don't like the video it has suggested, all you have to do is remove it fr
 
 Since Streamly Radio is a beta feature, be sure to report any issues or bugs to the [issues](//github.com/LNFWebsite/Streamly/issues) page.
 
+## Zen mode
+
+Zen mode is a new feature that lets you view your playlist exclusively without the header on top or the video manipulation panel below.
+
+Enter Zen mode by pressing `z`.
+
 ## Video Highlighting Legend
 
 In the playlist, you may notice some videos are highlighted in the playlist. These signify either an issue with playing the video, or a feature that is using one video over the others. These are their meanings:
