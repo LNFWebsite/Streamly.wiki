@@ -1,6 +1,6 @@
 # Welcome to Streamly!
 
-So you've made it to my project! I'll assume you would like to see it working, so... First things first, take a look at our [Playlist Wiki](//github.com/LNFWebsite/Streamly/wiki/Playlists), and click on one of the links to listen.
+So you've made it to my project! I'll assume you would like to see it working, so... First things first, take a look at the [Playlist Wiki](//github.com/LNFWebsite/Streamly/wiki/Playlists), and click on one of the links to listen.
 
 Now, for learning how to use it yourself, read on...
 
