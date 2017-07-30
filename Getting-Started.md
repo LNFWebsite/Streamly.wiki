@@ -54,9 +54,9 @@ Now, for learning how to use it yourself, read on...
 
 *Please, let me know if you have any suggestions by submitting an [issue](//github.com/LNFWebsite/Streamly/issues).*
 
-## Shuffle/Repeat/Added videos will play next
+## Advanced Playlist options
 
-These options are located in the settings panel.
+These are located in the settings panel.
 
 The *Added videos will play next* option lets you automatically place new videos in the playlist to play directly after the currently playing one. This is useful if you wish to quickly add a new video that you thought of without having to drag it up from the bottom of the playlist.
 
