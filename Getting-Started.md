@@ -56,7 +56,7 @@ Now, for learning how to use it yourself, read on...
 
 ## Advanced playlist options in-depth
 
-These are located in the settings panel (located bottom right).
+These are located in the settings panel (bottom right).
 
 The *Added videos will play next* option lets you automatically place new videos in the playlist to play directly after the currently playing one. This is useful if you wish to quickly add a new video that you thought of without having to drag it up from the bottom of the playlist.
 
