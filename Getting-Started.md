@@ -28,6 +28,8 @@ Now, for learning how to use it yourself, read on...
 
 **To reorder a video in your playlist**, just drag and drop it to where you want it in the playlist.
 
+**To combine two or more playlists**, paste your second playlist into the search box of your first playlist.
+
 **To skip to a certain video in your playlist**, click the play button on the right side of the video in the playlist.
 
 **To go forward in the playlist**, click the forward button which is to the right of the currently playing video at the bottom of the screen (or hit the right-arrow key on your keyboard).
