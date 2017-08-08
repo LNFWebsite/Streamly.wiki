@@ -4,7 +4,7 @@ So you've made it to my project! I'll assume you would like to see it working, s
 
 Now, for learning how to use it yourself, read on...
 
-**When first using Streamly you may need to allow pop-ups. These are used to display the results of your search for standard searching. [[instructions for Chrome](https://support.google.com/chrome/answer/95472?hl=en) [and Firefox](https://support.mozilla.org/en-US/kb/pop-blocker-settings-exceptions-troubleshooting)]**
+When first using Streamly you may need to allow pop-ups. These are used to display the results of your search for standard searching. [[instructions for Chrome](https://support.google.com/chrome/answer/95472?hl=en) [and Firefox](https://support.mozilla.org/en-US/kb/pop-blocker-settings-exceptions-troubleshooting)]
 
 ## Instructions
 
