@@ -32,13 +32,13 @@ When first using Streamly you may need to allow pop-ups. These are used to displ
 
 **To skip to a certain video in your playlist**, click the play button on the right side of the video in the playlist.
 
-**To go forward in the playlist**, click the forward button which is to the right of the currently playing video at the bottom of the screen (or hit the right-arrow key on your keyboard).
+**To go forward in the playlist**, click the forward button which is to the right of the currently playing video at the bottom of the screen (or hit the right-arrow key on your keyboard, or the default media player keys on your computer).
 
-**To go back in the playlist**, click the back button which is to the left of the currently playing video at the bottom of the screen (or hit the left-arrow key on your keyboard).
+**To go back in the playlist**, click the back button which is to the left of the currently playing video at the bottom of the screen (or hit the left-arrow key on your keyboard, or the default media player keys).
 
 **To rename your playlist**, click the playlist title and type the new name.
 
-**To pause video, skip through video, change volume... etc...** you may do this just as you normally would in YouTube (if you don't know how to do this, check out [this article](https://support.google.com/youtube/#topic=4355266)).
+**To pause video, skip through video, change volume... etc...** you may do this just as you normally would in YouTube (if you don't know how to do this, check out [this article](https://support.google.com/youtube/#topic=4355266)). Pausing may be done with the spacebar anytime, or the media player keys on your computer.
 
 **To repeat the playlist**, click the Playlist repeat button in the settings panel.
 
