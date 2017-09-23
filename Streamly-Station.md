@@ -12,15 +12,15 @@ Broadcasters would be able to utilize a playlist that they have already created 
 
 Broadcasters should be able to see how many people are listening to their station in real-time.
 
-### Basic features
+## Basic features
 
-#### Listener
+### Listener
 
 - Last 5 videos (if available), current video, next video
 - Accurate time sync with broadcaster
 - Voting on all videos
 
-#### Broadcaster
+### Broadcaster
 
 - Broadcast from a playlist
 - Reorder playlist and change current/next videos midstream
