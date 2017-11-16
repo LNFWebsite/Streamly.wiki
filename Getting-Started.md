@@ -22,7 +22,7 @@ When first using Streamly you may need to allow pop-ups. These are used to displ
 - Note: You may easily search for 'lyric' videos by adding an 'L' to the end of your search (This applies to both standard search and Quick Search).
 
   > wake me up by avicii l  
-  > shake it off by taylor swift l\\
+  > fire and rain by james taylor l\\
 
 **To remove a video from your playlist**, click the remove button on the right side of the video within the playlist.
 
