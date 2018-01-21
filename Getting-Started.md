@@ -52,6 +52,8 @@ When first using Streamly you may need to allow pop-ups. These are used to displ
 
 **To turn on Streamly Radio**, click the Streamly Radio button in the settings panel, or press the key "**R**". This will generate suggestions once a video is loaded (see more below).
 
+*If you might've accidentally closed your playlist before saving, check your browser history for the last entry to Streamly. I wouldn't rely on this alone to store your playlists though...*
+
 *Please, let me know if you have any suggestions by submitting an [issue](//github.com/LNFWebsite/Streamly/issues).*
 
 ## Advanced playlist options in-depth
@@ -66,7 +68,7 @@ The *Shuffle* option lets you randomly reorder the videos in your playlist. This
 
 *If you wish to revert to your playlist before shuffling, simply click the Shuffle button again (any videos added during your shuffle will be dumped to the end of your pre-shuffled playlist).*
 
-***Note:*** You may NOT revert to your pre-shuffled playlist after you have closed/refreshed the tab of Streamly on which you shuffled. This is because the pre-shuffled playlist is not stored in the playlist URL.
+***Note:*** You may not revert to your pre-shuffled playlist after you have closed/refreshed the tab of Streamly on which you shuffled. This is because the pre-shuffled playlist is not stored in the playlist URL. (Check your browser history, it may be in there...)
 
 By turning on both *Shuffle* and *Repeat* at the same time, Streamly will shuffle your playlist on every repeat. Changes made through this will also persist with the playlist but may likewise be reverted using the method stated above.
 
