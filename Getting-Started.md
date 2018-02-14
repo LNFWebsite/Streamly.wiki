@@ -4,13 +4,11 @@ So you've made it to my project! I'll assume you would like to see it working, s
 
 Now, for learning how to use it yourself, read on...
 
-When first using Streamly you may need to allow pop-ups. These are used to display the results of your search for standard searching. [[instructions for Chrome](https://support.google.com/chrome/answer/95472?hl=en) [and Firefox](https://support.mozilla.org/en-US/kb/pop-blocker-settings-exceptions-troubleshooting)]
-
 ## Instructions
 
 **To add a video to your new playlist**, search for the video using the searchbox on top:
 
-- For standard searching, a YouTube pop-up with search results will open. Once you find the video you wish to add, drag it over to the open Streamly tab and drop it anywhere on the screen. The pop-up will remain open after this by default so that you may quickly search for and add other videos. Once you are finished searching, close the pop-up.
+- For standard searching, a box with search results will open. Once you find the video you wish to add, click it.
 
 - For Quick Search, type your search followed by a backslash '\\'. The top search result will immediately pop in to your playlist.
 
