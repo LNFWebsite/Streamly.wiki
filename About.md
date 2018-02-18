@@ -42,10 +42,6 @@ I'll cut the chit-chat and let you take a look for yourself.
 
   A normal YouTube playlist does not allow you to add videos while you are playing the list. It also does not allow you to do advanced playlist manipulation such as re-ordering while playing. Streamly exists more as a queue that you may mess with at any time while playing. This is why most other YouTube players exist as well.
 
-- Why is there a pop-up for searching new videos to add?
-
-  This is because YouTube requires a company key to search for videos, however, I am in the process of testing an alternative to the pop-up.
-
 - Will I lose videos that are removed from YouTube?
 
   No. The playlist will still contain all information on the videos which are broken or removed from YouTube. Streamly will skip the video and highlight it in red to let you know that you must find a replacement. I'm looking into a method that will automatically drop in replacement videos.
