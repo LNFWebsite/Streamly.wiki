@@ -22,7 +22,7 @@ Now, for learning how to use it yourself, read on...
   > wake me up by avicii l  
   > fire and rain by james taylor l\\
 
-- ~~If you have a YouTube playlist that you would like to import, just drag&drop it or paste its URL into the searchbox. (Note: You may use your YouTube playlist/Mix as a radio station, see Streamly Radio below...)~~ Implementing tomorrow morning (8/5/2018)...
+- If you have a YouTube playlist that you would like to import, just drag and drop it or paste its URL into the searchbox. (Note: You may use your YouTube playlist/Mix as a radio station, see Streamly Radio below...)
 
 **To remove a video from your playlist**, click the remove button on the right side of the video within the playlist.
 
@@ -80,7 +80,7 @@ In order to use Streamly Radio, click the Streamly Radio icon in the settings pa
 
 Streamly Radio begins with the video which you are currently viewing and loads the following videos based on suggestions from that video. As you progress through the playlist, you will see one video highlighted in green. This is the one that suggestions are currently being generated from.
 
-~~If you wish to use a YouTube Mix or Playlist as a radio station *(so as not to load all videos at once)*, all you have to do is enter `-option radio` in the search box, and drag&drop or paste the YouTube Mix URL.~~ Implementing tomorrow morning (8/5/2018)...
+If you wish to use a YouTube Mix or Playlist as a radio station *(so as not to load all videos at once)*, all you have to do is check the box for 'Use YouTube Mix/Playlist as Radio' in the Settings menu (gear icon), and drag and drop or paste the YouTube Mix URL.
 
 If you wish to change which video to base from, all you have to do is shut off Streamly Radio, go to the video which you choose as the "base" video, and start Streamly Radio again. You may then go to the end of your playlist and it will generate from the video you chose.
 
