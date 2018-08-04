@@ -22,6 +22,8 @@ Now, for learning how to use it yourself, read on...
   > wake me up by avicii l  
   > fire and rain by james taylor l\\
 
+- If you have a YouTube playlist that you would like to import, just drag&drop it or paste its URL into the searchbox. (Note: You may use your YouTube playlist/Mix as a radio station, see Streamly Radio below...)
+
 **To remove a video from your playlist**, click the remove button on the right side of the video within the playlist.
 
 **To reorder a video in your playlist**, just drag and drop it to where you want it in the playlist.
@@ -78,11 +80,11 @@ In order to use Streamly Radio, click the Streamly Radio icon in the settings pa
 
 Streamly Radio begins with the video which you are currently viewing and loads the following videos based on suggestions from that video. As you progress through the playlist, you will see one video highlighted in green. This is the one that suggestions are currently being generated from.
 
-Every 25 videos, this "base" video generating the suggestions changes to the one you are currently playing. If you wish to change this manually, all you have to do is shut off Streamly Radio, go to the video which you choose as the "base" video, and start Streamly Radio again. You may then go to the end of your playlist and it will generate from the video you chose.
+If you wish to use a YouTube Mix or Playlist as a radio station, all you have to do is enter `-option radio` in the search box, and drag&drop or paste the YouTube Mix URL.
+
+If you wish to change which video to base from, all you have to do is shut off Streamly Radio, go to the video which you choose as the "base" video, and start Streamly Radio again. You may then go to the end of your playlist and it will generate from the video you chose.
 
 If you don't like the video it has suggested, all you have to do is remove it from the playlist.
-
-Since Streamly Radio is a beta feature, be sure to report any issues or bugs to the [issues](//github.com/LNFWebsite/Streamly/issues) page.
 
 ## Video Highlighting Legend
 
