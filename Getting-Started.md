@@ -11,16 +11,9 @@ Now, for learning how to use it yourself, read on...
 - For standard searching, a box with search results will open. Once you find the video you wish to add, click it.
 
 - For Quick Search, type your search followed by a backslash '\\'. The top search result will immediately pop in to your playlist.
+  *If the first search result isn't what you were looking for, type a backslash '\\' without any search to add the 2nd result. Backslash again for 3rd result... etc...*
 
-  > some nights by fun\\  
-  > a tale of two cities librivox\\
-
-  *If the first search result isn't what you were looking for, type a backslash '\\' without any search to add the 2nd search result. Backslash again for 3rd result... etc...*
-
-- Note: You may easily search for 'lyric' videos by adding an 'L' to the end of your search (This applies to both standard search and Quick Search).
-
-  > wake me up by avicii l  
-  > fire and rain by james taylor l\\
+- You may easily search for 'lyric' videos by adding an "**L**" to the end of your search (This applies to both standard search and Quick Search).
 
 - If you have a YouTube playlist that you would like to import, just drag and drop it or paste its URL into the searchbox. (Note: You may use your YouTube playlist/Mix as a radio station, see Streamly Radio below...)
 
@@ -29,6 +22,8 @@ Now, for learning how to use it yourself, read on...
 **To reorder a video in your playlist**, just drag and drop it to where you want it in the playlist.
 
 **To combine two or more playlists**, paste your second playlist into the search box of your first playlist. (You can drag and drop it in as well)
+
+**To clear your playlist**, click the *Streamly* logo in the upper right. (To undo this if you press it accidentally, just hit the back button on your browser)
 
 **To skip to a certain video in your playlist**, click the play button on the right side of the video in the playlist.
 
@@ -50,7 +45,7 @@ Now, for learning how to use it yourself, read on...
 
 **To turn on shuffle repeat**, turn on both shuffle and repeat at the same time.
 
-**To turn on Streamly Radio**, click the Streamly Radio button in the settings panel, or press the key "**R**". This will generate suggestions once a video is loaded (see more below).
+**To turn on Streamly Radio**, click the Streamly Radio button in the settings panel, or press the "**R**" key. This will generate suggestions once a video is loaded (see more below).
 
 *If you might've accidentally closed your playlist before saving, check your browser history for the last entry to Streamly. I wouldn't rely on this alone to store your playlists though...*
 
