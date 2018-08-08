@@ -10,10 +10,10 @@ Now, for learning how to use it yourself, read on...
 
 - For standard searching, a box with search results will open. Once you find the video you wish to add, click it.
 
-- For Quick Search, type your search followed by a backslash '\\'. The top search result will immediately pop in to your playlist.
-  *If the first search result isn't what you were looking for, type a backslash '\\' without any search to add the 2nd result. Backslash again for 3rd result... etc...*
+- For Quick Search, type your search followed by a backslash <kbd>\\</kbd>. The top search result will immediately pop in to your playlist.
+  *If the first search result isn't what you were looking for, type a backslash <kbd>\\</kbd> without any search to add the 2nd result. Backslash again for 3rd result... etc...*
 
-- You may easily search for 'lyric' videos by adding an "**L**" to the end of your search (This applies to both standard search and Quick Search).
+- You may easily search for 'lyric' videos by adding an <kbd>L</kbd> to the end of your search (This applies to both standard search and Quick Search).
 
 - If you have a YouTube playlist that you would like to import, just drag and drop it or paste its URL into the searchbox. (Note: You may use your YouTube playlist/Mix as a radio station, see Streamly Radio below...)
 
@@ -45,7 +45,7 @@ Now, for learning how to use it yourself, read on...
 
 **To turn on shuffle repeat**, turn on both shuffle and repeat at the same time.
 
-**To turn on Streamly Radio**, click the Streamly Radio button in the settings panel, or press the "**R**" key. This will generate suggestions once a video is loaded (see more below).
+**To turn on Streamly Radio**, click the Streamly Radio button in the settings panel, or press the <kbd>r</kbd> key. This will generate suggestions once a video is loaded (see more below).
 
 *If you might've accidentally closed your playlist before saving, check your browser history for the last entry to Streamly. I wouldn't rely on this alone to store your playlists though...*
 
@@ -93,13 +93,21 @@ A video highlighted in *red* encountered an error when Streamly attempted to pla
 
 All of these highlights only persist (last) for the duration of your browser's tab. They are not added to your playlist.
 
-## Zen mode
+## View Modes
 
+There are two view modes that can be activated for optimal usage of Streamly:
+
+### Zen mode
 Zen mode is a new feature that lets you view your playlist exclusively without the header on top or the video manipulation panel below.
 
-To enable/disable Zen mode, press `z`.
+To enable/disable Zen mode, press <kbd>z</kbd>.
 
 All normal video features may be operated with the arrow keys and the spacebar while in Zen mode.
+
+### Side-by-side View
+Side-by-side view displays the video and playlist right next to each other in order to make viewing the video easier by increasing its size.
+
+To enable/disable, press <kbd>v</kbd>.
 
 ## Tips and Tricks
 
