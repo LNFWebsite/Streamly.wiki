@@ -100,7 +100,7 @@ There are two view modes that can be activated for optimal usage of Streamly:
 ### Zen mode
 Zen mode is a new feature that lets you view your playlist exclusively without the header on top or the video manipulation panel below. To enable/disable Zen mode, press <kbd>z</kbd>.
 
-All normal video features may be operated with the arrow keys and the spacebar while in Zen mode.
+All normal video features may be operated with the arrow keys and the spacebar (or your computer's media keys) while in Zen mode.
 
 ### Side-by-side view
 Side-by-side view displays the video and playlist right next to each other. This makes the video larger and easier to watch.
