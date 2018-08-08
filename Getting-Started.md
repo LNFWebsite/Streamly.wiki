@@ -105,8 +105,7 @@ To enable/disable Zen mode, press <kbd>z</kbd>.
 All normal video features may be operated with the arrow keys and the spacebar while in Zen mode.
 
 ### Side-by-side View
-Side-by-side view displays the video and playlist right next to each other in order to make viewing the video easier by increasing its size.
-
+Side-by-side view displays the video and playlist right next to each other. This makes the video larger and easier to watch.
 To enable/disable, press <kbd>v</kbd>.
 
 ## Tips and Tricks
