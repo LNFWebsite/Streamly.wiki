@@ -15,7 +15,7 @@ Now, for learning how to use it yourself, read on...
 
 - You may easily search for 'lyric' videos by adding an <kbd>L</kbd> to the end of your search (This applies to both standard search and Quick Search).
 
-- If you have a YouTube playlist that you would like to import, just drag and drop it or paste its URL into the searchbox. (Note: You may use your YouTube playlist/Mix as a radio station, see Streamly Radio below...)
+- If you have a YouTube playlist that you would like to import, just drag and drop it or paste its URL into the searchbox. (Note: You may use your YouTube playlist/Mix as a radio station, see [Streamly Radio](#streamly-radio) below...)
 
 **To remove a video from your playlist**, click the remove button on the right side of the video within the playlist.
 
