@@ -30,7 +30,7 @@ I'll cut the chit-chat and let you take a look for yourself.
 
   Be sure to go to [Getting Started](https://github.com/LNFWebsite/Streamly/wiki/Getting-Started) for instructions on how to use
 
-- The whole open-source project is [hosted on GitHub](https://github.com/LNFWebsite/Streamly) under the MIT License
+- The whole open-source project is [hosted on GitHub](https://github.com/LNFWebsite/Streamly) under the Apache License
 
 - [streamly.us.to](http://streamly.us.to) is a quick way to open Streamly
 
