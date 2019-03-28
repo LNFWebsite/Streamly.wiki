@@ -108,6 +108,8 @@ To enable/disable, press <kbd>v</kbd>.
 
 ## Tips and Tricks
 
+- Want to use Streamly on Android? Just open it up in Chrome and hit the menu to `Add to Homescreen`. Open it up for a clean mobile Streamly experience. *Or start it playing, then hit the home button, pull down from the notification center, and hit the play/pause on Chrome's persistent notification for background audio!*
+
 - You can convert Streamly into a web-app by going to `More tools...->Add to Desktop` on Chrome and keeping `Open as Window` checked. *You can then shrink this down to a mobile size and enter Zen mode for a simple clean interface for your on-the-fly playlists.* (I'm not sure how to do this on other browsers such as Firefox, but if you know the method, please write it here or contact me.)
 
 - If you have a YouTube video open already and you want to add it to Streamly, just copy its URL (either youtu.be or the normal youtube.com) and paste it into the Streamly search box. This can be done even easier by clicking the share button below the YouTube video if on youtube.com, otherwise if you are viewing the video in an embedded frame, just drag and drop the YouTube logo in the bottom right of the video to the open Streamly tab.
