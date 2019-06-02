@@ -36,18 +36,4 @@ I'll cut the chit-chat and let you take a look for yourself.
 
 - Streamly's subreddit: [/r/StreamlyReddit](https://www.reddit.com/r/StreamlyReddit/)
 
-## FAQ
-
-- What makes this any different from a YouTube playlist?
-
-  A normal YouTube playlist does not allow you to add videos while you are playing the list. It also does not allow you to do advanced playlist manipulation such as re-ordering while playing. Streamly exists more as a queue that you may mess with at any time while playing. This is why most other YouTube players exist as well.
-
-- Will I lose videos that are removed from YouTube?
-
-  No. The playlist will still contain all information on the videos which are broken or removed from YouTube. Streamly will skip the video and highlight it in red to let you know that you must find a replacement. I'm looking into a method that will automatically drop in replacement videos.
-
-- Why is it so important to not use a company key to access video metadata?
-
-  This is important because it requires nothing special to operate Streamly. It is currently hosted on GitHub Pages, but may be cloned to any server and will still work the same. The safety of your playlist is achieved by knowing that you may easily run the script on your own without relying on me, GitHub, or anyone else.
-
 Thanks for taking the time to read! I hope that you will find Streamly as useful as I have. Happy Streaming!
