@@ -10,11 +10,11 @@ Knowing that YouTube was a semi-safe spot to find music videos (given their owne
 
 Shucks! Burnt twice over on projects that stored my playlists on their "failsafe" servers, I decided to take things into my own hands.
 
-I created a browser script named "Streamly" to solve my needs. Streamly is written entirely in JavaScript (runs entirely in your browser) and does not use any company key (API key) or third parties to gather video information. All playlist information is stored into the URL of Streamly, so that YOU have total control of your playlists.
+I created a browser script named "Streamly" to solve my needs. Streamly is written entirely in JavaScript (runs entirely in your browser) and does not use any company key (API key) to gather information. All playlist information is stored into the URL of Streamly, so that YOU have total control of your playlists.
 
-It's still in beta stage but I'm improving it all the time. Many new features are in store for Streamly, such as importing playlists from YouTube, and the ability to change the background image based on user-preference.
+Streamly is perpetually in beta stage as I'm improving it all the time. Many new features are in store for Streamly, such as the ability to change the background image based on user-preference.
 
-Over the last year I've improved many aspects of Streamly but have had to portion my time towards other responsibilities. If you find anything that you think could be better, or discover any bugs with how it operates please let me know! Working on bugs or improvements that you let me know about ultimately take priority. I'm always happy to help! Thanks for your understanding.
+Over the last 5 years I've improved nearly every aspect of Streamly but have had to portion my time towards other responsibilities. If you find anything that you think could be better, or discover any bugs with how it operates please let me know! Working on bugs or improvements that you let me know about ultimately take priority. I'm always happy to help! Thanks for your understanding.
 
 ## Streamly
 
