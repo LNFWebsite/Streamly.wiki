@@ -47,6 +47,8 @@ Now, for learning how to use it yourself, read on...
 
 **To turn on Streamly Radio**, click the Streamly Radio button in the settings panel or on the video you would like to generate suggestions from, or press the <kbd>r</kbd> key. Subsequent hits of the <kbd>r</kbd> key will load more videos (see more below).
 
+**To change the background**, drag and drop or paste the URL of your new background. This will persist for the duration of your browsing session.
+
 *If you might've accidentally closed your playlist before saving, check your browser history for the last entry to Streamly. I wouldn't rely on this alone to store your playlists though...*
 
 *Please, let me know if you have any suggestions by submitting an [issue](//github.com/LNFWebsite/Streamly/issues).*
