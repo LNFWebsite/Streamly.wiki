@@ -45,7 +45,7 @@ Now, for learning how to use it yourself, read on...
 
 **To turn on shuffle repeat**, turn on both shuffle and repeat at the same time.
 
-**To turn on Streamly Radio**, click the Streamly Radio button in the settings panel or on the video you would like to generate suggestions from, or press the <kbd>r</kbd> key. Subsequent hits of the <kbd>r</kbd> key will load more videos (see more below).
+**To turn on Streamly Radio**, click the Streamly Radio button in the settings panel or on the video you would like to generate suggestions from, or press the <kbd>r</kbd> key. Subsequent hits of the <kbd>r</kbd> key will load more videos ([see more below](#streamly-radio)).
 
 **To change the background**, drag and drop or paste the URL of your new background. This will persist for the duration of your browsing session.
 
