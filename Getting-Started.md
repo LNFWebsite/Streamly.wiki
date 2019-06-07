@@ -76,12 +76,12 @@ By turning on both *Shuffle* and *Repeat* at the same time, Streamly will shuffl
 Streamly Radio is a feature of which automatically adds suggested videos to the playlist.
 
 In order to use Streamly Radio, either:
-- Click the radio icon in the settings panel (or press the key "**R**").
+- Click the radio icon in the settings panel (or press the <kbd>R</kbd> key).
 - Or click the radio icon in the video you would like to base suggestions from.
 
 Streamly Radio begins with the video which you are currently viewing (or a different one you've specified) and loads the following videos based on suggestions from that video. As you progress through the playlist, you will see one video highlighted in green. This is the one that suggestions are currently being generated from.
 
-To load more suggestions manually rather than waiting to reach the end of the playlist, hit the <kbd>r</kbd> key while it's running. New suggestions will be dropped in. Turn on 'Added videos play next' when doing this to load suggestions to play immediately.
+To load more suggestions manually rather than waiting to reach the end of the playlist, hit the <kbd>R</kbd> key while it's running. New suggestions will be dropped in. Turn on 'Added videos play next' when doing this to load suggestions to play immediately.
 
 If you wish to use a YouTube Mix or Playlist as a radio station *(so as not to load all videos at once)*, all you have to do is check the box for 'Use YouTube Mix/Playlist as Radio' in the Settings menu (gear icon), and drag and drop or paste the YouTube Mix URL.
 
