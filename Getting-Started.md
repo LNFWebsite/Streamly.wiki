@@ -49,7 +49,7 @@ Now, for learning how to use it yourself, read on...
 
 **To change the background**, drag and drop or paste the URL of your new background. This will persist for the duration of your browsing session.
 
-**To enter side-by-side view, click the button to the right of the "Save playlist" button or hit the <kbd>V</kbd> key. This styling change will persist for the duration of your browsing session.
+**To enter side-by-side view**, click the button to the right of the "Save playlist" button or hit the <kbd>V</kbd> key. This styling change will persist for the duration of your browsing session.
 
 *If you might've accidentally closed your playlist before saving, check your browser history for the last entry to Streamly. I wouldn't rely on this alone to store your playlists though...*
 
