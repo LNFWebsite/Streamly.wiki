@@ -45,9 +45,11 @@ Now, for learning how to use it yourself, read on...
 
 **To turn on shuffle repeat**, turn on both shuffle and repeat at the same time.
 
-**To turn on Streamly Radio**, click the Streamly Radio button in the settings panel or on the video you would like to generate suggestions from, or press the <kbd>r</kbd> key. Subsequent hits of the <kbd>r</kbd> key will load more videos ([see more below](#streamly-radio)).
+**To turn on Streamly Radio**, click the Streamly Radio button in the settings panel or on the video you would like to generate suggestions from, or press the <kbd>R</kbd> key. Subsequent hits of the <kbd>R</kbd> key will load more videos ([see more below](#streamly-radio)).
 
 **To change the background**, drag and drop or paste the URL of your new background. This will persist for the duration of your browsing session.
+
+**To enter side-by-side view, click the button to the right of the "Save playlist" button or hit the <kbd>V</kbd> key. This styling change will persist for the duration of your browsing session.
 
 *If you might've accidentally closed your playlist before saving, check your browser history for the last entry to Streamly. I wouldn't rely on this alone to store your playlists though...*
 
@@ -112,7 +114,7 @@ All normal video features may be operated with the arrow keys and the spacebar (
 
 ### Side-by-side view
 Side-by-side view displays the video and playlist right next to each other. This makes the video larger and easier to watch.
-To enable/disable, press <kbd>v</kbd>.
+To enable/disable, press the side-by-side view button next to the "Save playlist" button, or press the <kbd>v</kbd> key.
 
 ## Tips and Tricks
 
