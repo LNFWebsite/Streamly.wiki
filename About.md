@@ -12,7 +12,7 @@ Shucks! Burnt twice over on projects that stored my playlists on their "failsafe
 
 I created a browser script named "Streamly" to solve my needs. Streamly is written entirely in JavaScript (runs entirely in your browser) and does not use any company key (API key) to gather information. All playlist information is stored into the URL of Streamly, so that YOU have total control of your playlists.
 
-Streamly is perpetually in beta stage as I'm improving it all the time. Many new features are in store for Streamly, such as the ability to change the background image based on user-preference.
+Streamly is perpetually in beta stage as I'm improving it all the time. Many new features are in store for Streamly in the coming months.
 
 Over the last 5 years I've improved nearly every aspect of Streamly but have had to portion my time towards other responsibilities. If you find anything that you think could be better, or discover any bugs with how it operates please let me know! Working on bugs or improvements that you let me know about ultimately take priority. I'm always happy to help! Thanks for your understanding.
 
