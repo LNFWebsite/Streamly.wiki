@@ -23,7 +23,7 @@ Now, for learning how to use it yourself, read on...
 
 **To combine two or more playlists**, paste your second playlist into the search box of your first playlist. (You can drag and drop it in as well)
 
-**To clear your playlist**, click the *Streamly* logo in the upper right. (To undo this if you press it accidentally, just hit the back button on your browser)
+**To clear your playlist**, click the *Streamly* logo in the upper left. (To undo this if you press it accidentally, just hit the back button on your browser)
 
 **To skip to a certain video in your playlist**, click the play button on the right side of the video in the playlist.
 
